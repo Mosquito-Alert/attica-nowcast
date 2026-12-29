@@ -1,6 +1,6 @@
 # Attica mosquito nowcast
 
-Daily estimates of the activity of the tiger mosquito (*Aedes albopictus*) in Attica, for the region as a whole,
+Daily estimates of the activity of *Aedes* mosquitoes in Attica, for the region as a whole,
 from the smart traps of the Benaki Phytopathological Institute and the weather. The site,
 [labs.mosquitoalert.com/attica-nowcast](https://labs.mosquitoalert.com/attica-nowcast/), shows them as charts. This
 repository holds the site's code; every estimate it has published is in
